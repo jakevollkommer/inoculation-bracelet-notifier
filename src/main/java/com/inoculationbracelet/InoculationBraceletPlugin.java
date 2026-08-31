@@ -22,7 +22,7 @@ import net.runelite.client.util.LinkBrowser;
 @PluginDescriptor(
 	name = "Inoculation Bracelet Notifier",
 	description = "Shows an icon when you are not wearing a bracelet of inoculation",
-	tags = {"jake", "inoculation", "bracelet", "disease", "diseased", "immunity", "notifier", "notify", "reminder", "warning", "missing", "unequipped", "equipment", "gear", "jewellery", "jewelry", "ruby", "zogre", "zogres", "skogre", "jiggig", "icon", "overlay"}
+	tags = {"jake", "inoculation", "bracelet", "disease", "diseased", "immunity", "maggot", "maggots", "maggot king", "king", "boss", "notifier", "notify", "reminder", "warning", "missing", "unequipped", "equipment", "gear", "jewellery", "jewelry", "ruby", "zogre", "zogres", "skogre", "jiggig", "icon", "overlay"}
 )
 public class InoculationBraceletPlugin extends Plugin
 {
